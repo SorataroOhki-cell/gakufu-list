@@ -1,0 +1,946 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>吹奏楽部 楽譜一覧</title><style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"Hiragino Sans",sans-serif;background:#10131c;color:#f3ead2}
+.wrap{max-width:760px;margin:0 auto;padding:18px 14px 40px}h1{font-size:26px;margin:6px 0;color:#e8c877}
+.sub{color:#b8b0a0;font-size:13px;margin-bottom:14px}
+input{width:100%;padding:13px 16px;border-radius:99px;border:1px solid #3a3f52;background:#1a1e2c;color:#fff;font-size:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
+.chip{border:1px solid #4a4f66;background:#1a1e2c;color:#ddd6c4;border-radius:99px;padding:8px 15px;font-size:14px;cursor:pointer}
+.chip.on{background:#e8c877;color:#1a1e2c;font-weight:800;border-color:#e8c877}
+.card{background:#1a1e2c;border:1px solid #2c3147;border-radius:16px;padding:14px 16px;margin:10px 0}
+.num{color:#e8c877;font-size:12px;font-weight:800;letter-spacing:.08em}
+h2{margin:3px 0 8px;font-size:19px;color:#fff}
+.tag{display:inline-block;background:#2c3147;border-radius:99px;padding:3px 11px;font-size:12px;margin-right:6px}
+.tag.st{color:#9fe8b4}.meta{color:#b8b0a0;font-size:13px;margin-top:8px}
+.ref{display:inline-block;margin-top:10px;color:#e8c877;font-weight:800;text-decoration:none}
+#count{color:#b8b0a0;font-size:13px;margin:10px 2px}
+</style></head><body><div class="wrap">
+<h1>吹奏楽部 楽譜一覧</h1><div class="sub">全228曲 ・ 曲名や番号で検索できます</div>
+<input id="q" type="search" placeholder="曲名・番号・作曲者・出版社・編成で検索">
+<div class="chips" id="genres"><button class="chip on" data-g="すべて">すべて</button><button class="chip" data-g="コンクール">コンクール</button><button class="chip" data-g="アンサンブル">アンサンブル</button><button class="chip" data-g="ポップス">ポップス</button><button class="chip" data-g="応援">応援</button></div><div class="chips" id="statuses"><button class="chip on" data-s="すべて">すべて</button><button class="chip" data-s="楽譜だな">楽譜だな</button><button class="chip" data-s="離れ">離れ</button><button class="chip" data-s="貸出">貸出</button><button class="chip" data-s="紛失">紛失</button></div>
+<div id="count"></div>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="1 rpg   ">
+<div class="num">No.001</div><h2>RPG</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=AaKzmh3IW_A" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="2 青いベンチ   ">
+<div class="num">No.002</div><h2>青いベンチ</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="3 明日があるさ   ">
+<div class="num">No.003</div><h2>明日があるさ</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="4 明日も   ">
+<div class="num">No.004</div><h2>明日も</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=hEWEZ0arB5U" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="5 asphalt cocktail   ">
+<div class="num">No.005</div><h2>Asphalt Cocktail</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=8wAckoFbmgQ" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="応援" data-status="楽譜だな" data-search="6 アップルマーチ   ">
+<div class="num">No.006</div><h2>アップルマーチ</h2>
+<div class="tags"><span class="tag">応援</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=Gphd6NsqB8c" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="7 アフリカンシンフォニー   ">
+<div class="num">No.007</div><h2>アフリカンシンフォニー</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="8 a whole new world   ">
+<div class="num">No.008</div><h2>A WHOLE NEW WORLD</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=6-W-PJ7gqqM" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="応援" data-status="楽譜だな" data-search="9 アメリカンパトロール   ">
+<div class="num">No.009</div><h2>アメリカンパトロール</h2>
+<div class="tags"><span class="tag">応援</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=Ms0QmHbKGLA" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="10 aladdin   ">
+<div class="num">No.010</div><h2>ALADDIN</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=7sXenHqMKs0" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="11 ありがとう   ">
+<div class="num">No.011</div><h2>ありがとう</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="12 アルヴァーマ序曲   ">
+<div class="num">No.012</div><h2>アルヴァーマ序曲</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=3PcpSj-H8Ho" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="13 arsenal   ">
+<div class="num">No.013</div><h2>ARSENAL</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=kEmsoRxKk7w" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="14 allegro   ">
+<div class="num">No.014</div><h2>Allegro</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="15 under the sea   ">
+<div class="num">No.015</div><h2>UNDER THE SEA</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=LS6d6rB5zzI" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="16 生きる   ">
+<div class="num">No.016</div><h2>生きる</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="17 イチブトゼンブ   ">
+<div class="num">No.017</div><h2>イチブトゼンブ</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="18 一週間   ">
+<div class="num">No.018</div><h2>一週間</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="19 it&#x27;ll be magical!   ">
+<div class="num">No.019</div><h2>It&#x27;ll Be Magical!</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=wMNeZ3cf9mM" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="20 in the mood   ">
+<div class="num">No.020</div><h2>IN THE MOOD</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=kzRnyDD1eyw" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="21 ウィーアー!   ">
+<div class="num">No.021</div><h2>ウィーアー!</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=4w6YLMkRfVw" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="22 上を向いて歩こう   ">
+<div class="num">No.022</div><h2>上を向いて歩こう</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=9AtlvFSqrvo" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="23 打上花火   ">
+<div class="num">No.023</div><h2>打上花火</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=L_f1fO7LBS8" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="24 ultra soul   ">
+<div class="num">No.024</div><h2>ultra soul</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=76PjzNFgzfE" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="25 エイプリルリーフ   ">
+<div class="num">No.025</div><h2>エイプリルリーフ</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="26 akb48コレクション2011   ">
+<div class="num">No.026</div><h2>AKB48コレクション2011</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="27 yell   ">
+<div class="num">No.027</div><h2>YELL</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="応援" data-status="楽譜だな" data-search="28 エールマーチ   ">
+<div class="num">No.028</div><h2>エールマーチ</h2>
+<div class="tags"><span class="tag">応援</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=UUXSOXQLzGo" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="アンサンブル" data-status="楽譜だな" data-search="29 エオリアンカルテット   ">
+<div class="num">No.029</div><h2>エオリアンカルテット</h2>
+<div class="tags"><span class="tag">アンサンブル</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="30 &quot;extreme&quot; in the sky of liberty   ">
+<div class="num">No.030</div><h2>&quot;Extreme&quot; in the sky of liberty</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="31 エトピリカ   ">
+<div class="num">No.031</div><h2>エトピリカ</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=gHYvFqcwrgM" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="32 over drive   ">
+<div class="num">No.032</div><h2>Over Drive</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="33 oh, pretty woman   ">
+<div class="num">No.033</div><h2>OH, PRETTY WOMAN</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=AwUNgkBYXyE" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="34 オーメンズオブラブ   ">
+<div class="num">No.034</div><h2>オーメンズオブラブ</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=GPVwMvyV9Oc" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="35 学園天国   ">
+<div class="num">No.035</div><h2>学園天国</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=3sdj7DTp2gg" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="36 崖の上のポニョ   ">
+<div class="num">No.036</div><h2>崖の上のポニョ</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=R9r4AxaHuBs" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="37 風が吹いている   ">
+<div class="num">No.037</div><h2>風が吹いている</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="38 風になりたい   ">
+<div class="num">No.038</div><h2>風になりたい</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=vayB8UefVbA" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="39 カチューシャ   ">
+<div class="num">No.039</div><h2>カチューシャ</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="40 勝手にシンドバッド   ">
+<div class="num">No.040</div><h2>勝手にシンドバッド</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=t9H-La-IJms" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="応援" data-status="楽譜だな" data-search="41 カピタン   ">
+<div class="num">No.041</div><h2>カピタン</h2>
+<div class="tags"><span class="tag">応援</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=TJtU5bjI77g" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="42 鎌倉殿の13人 メインテーマ   ">
+<div class="num">No.042</div><h2>鎌倉殿の13人 メインテーマ</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=uIKjYQUmk5g" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="アンサンブル" data-status="楽譜だな" data-search="43 quartets   ">
+<div class="num">No.043</div><h2>QUARTETS</h2>
+<div class="tags"><span class="tag">アンサンブル</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="44 かわいい女   ">
+<div class="num">No.044</div><h2>かわいい女</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="45 可愛くてごめん   ">
+<div class="num">No.045</div><h2>可愛くてごめん</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=qDELY2OihQk" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="応援" data-status="楽譜だな" data-search="46 平成8年度全国高等学校総合体育大会式典行進曲(君が代、とくしょうか)   ">
+<div class="num">No.046</div><h2>平成8年度全国高等学校総合体育大会式典行進曲(君が代、とくしょうか)</h2>
+<div class="tags"><span class="tag">応援</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="47 君の瞳に恋してる   ">
+<div class="num">No.047</div><h2>君の瞳に恋してる</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=WqYAPOPgkaE" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="応援" data-status="楽譜だな" data-search="48 巨人軍選手別応援歌第2集   ">
+<div class="num">No.048</div><h2>巨人軍選手別応援歌第2集</h2>
+<div class="tags"><span class="tag">応援</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="49 銀河と迷路   ">
+<div class="num">No.049</div><h2>銀河と迷路</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=ND5VZXm1zTI" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="50 紅   ">
+<div class="num">No.050</div><h2>紅</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=WBzppsmVzYU" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="51 紅蓮の弓矢   ">
+<div class="num">No.051</div><h2>紅蓮の弓矢</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=MuHdh9gIlxo" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="52 k点を超えて   ">
+<div class="num">No.052</div><h2>K点を超えて</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=OGE98lBjVx0" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="53 get it on ~黒い炎~   ">
+<div class="num">No.053</div><h2>Get It On ~黒い炎~</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=rFvrYQOIp30" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="54 交響曲第九番   ">
+<div class="num">No.054</div><h2>交響曲第九番</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="応援" data-status="楽譜だな" data-search="55 行進曲「ふじさん」   ">
+<div class="num">No.055</div><h2>行進曲「ふじさん」</h2>
+<div class="tags"><span class="tag">応援</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="応援" data-status="楽譜だな" data-search="56 高体連の歌   ">
+<div class="num">No.056</div><h2>高体連の歌</h2>
+<div class="tags"><span class="tag">応援</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="57 ghost train   ">
+<div class="num">No.057</div><h2>GHOST TRAIN</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=QDm20ukVlAA" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="58 鼓響…故郷   ">
+<div class="num">No.058</div><h2>鼓響…故郷</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="59 故郷の空 in swing   ">
+<div class="num">No.059</div><h2>故郷の空 in Swing</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=2Ux8ta45hHk" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="応援" data-status="楽譜だな" data-search="60 gonna fly now   ">
+<div class="num">No.060</div><h2>GONNA FLY NOW</h2>
+<div class="tags"><span class="tag">応援</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=E-3RyB7HveM" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="応援" data-status="楽譜だな" data-search="61 平成8年度全国高等学校総合体育大会式典音楽使用曲 コパカバーナ   ">
+<div class="num">No.061</div><h2>平成8年度全国高等学校総合体育大会式典音楽使用曲 コパカバーナ</h2>
+<div class="tags"><span class="tag">応援</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="62 corsican litany   ">
+<div class="num">No.062</div><h2>CORSICAN LITANY</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=TNXaf2p_Go0" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="63 コンサートバンドとジャズアンサンブルのためのラプソディ   ">
+<div class="num">No.063</div><h2>コンサートバンドとジャズアンサンブルのためのラプソディ</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=ULCgScT8Umw" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="64 コンサートマーチ 虹色の未来   ">
+<div class="num">No.064</div><h2>コンサートマーチ 虹色の未来</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=GIjyQcX_fkI" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="応援" data-status="楽譜だな" data-search="65 コンバットマーチ   ">
+<div class="num">No.065</div><h2>コンバットマーチ</h2>
+<div class="tags"><span class="tag">応援</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=sZMXjaWwJlY" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="66 the wave   ">
+<div class="num">No.066</div><h2>The WAVE</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="67 サウンドオブミュージック   ">
+<div class="num">No.067</div><h2>サウンドオブミュージック</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=lhscSfTF8Xw" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="68 桜   ">
+<div class="num">No.068</div><h2>桜</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="69 さくらのうた   ">
+<div class="num">No.069</div><h2>さくらのうた</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=evHsbFIevV0" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="70 さくらんぼ   ">
+<div class="num">No.070</div><h2>さくらんぼ</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=pD6CZ9WMkgU" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="71 the typewriter   ">
+<div class="num">No.071</div><h2>The typewriter</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=PfKmaYWEUEs" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="72 the phantom of opera medley   ">
+<div class="num">No.072</div><h2>THE PHANTOM OF OPERA MEDLEY</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=CvNpdlUiXlo" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="73 summer   ">
+<div class="num">No.073</div><h2>SUMMER</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=SzrpF4kSQ98" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="74 &quot;the many window&quot; セレクション   ">
+<div class="num">No.074</div><h2>&quot;The Many Window&quot; セレクション</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="75 さよなら 大好きな人   ">
+<div class="num">No.075</div><h2>さよなら 大好きな人</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="76 残酷な天使のテーゼ   ">
+<div class="num">No.076</div><h2>残酷な天使のテーゼ</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=JnOS1kuFebs" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="77 サンバデジャネイロ   ">
+<div class="num">No.077</div><h2>サンバデジャネイロ</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=PaA6GuYF9kc" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="78 サンライズ   ">
+<div class="num">No.078</div><h2>サンライズ</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="79 secret base 〜君がくれたもの〜   ">
+<div class="num">No.079</div><h2>secret base 〜君がくれたもの〜</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="80 share the world   ">
+<div class="num">No.080</div><h2>SHARE THE WORLD</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="アンサンブル" data-status="楽譜だな" data-search="81 j-pop stage for 少人数 vol.2   ">
+<div class="num">No.081</div><h2>J-pop stage for 少人数 vol.2</h2>
+<div class="tags"><span class="tag">アンサンブル</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="82 james bond theme   ">
+<div class="num">No.082</div><h2>JAMES BOND THEME</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=bnve-5oK-mY" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="応援" data-status="楽譜だな" data-search="83 士官候補生   ">
+<div class="num">No.083</div><h2>士官候補生</h2>
+<div class="tags"><span class="tag">応援</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=wOrcVW8dqMQ" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="アンサンブル" data-status="楽譜だな" data-search="84 60flute quartets   ">
+<div class="num">No.084</div><h2>60flute quartets</h2>
+<div class="tags"><span class="tag">アンサンブル</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="85 島唄   ">
+<div class="num">No.085</div><h2>島唄</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="86 シュガーソングとビターステップ   ">
+<div class="num">No.086</div><h2>シュガーソングとビターステップ</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=HRaVx27q25Q" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="87 jupyter   ">
+<div class="num">No.087</div><h2>Jupyter</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="88 春夏秋冬   ">
+<div class="num">No.088</div><h2>春夏秋冬</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="89 じょいふる   ">
+<div class="num">No.089</div><h2>じょいふる</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="90 情熱大陸   ">
+<div class="num">No.090</div><h2>情熱大陸</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=TlHEaglvD2g" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="91 sing, sing, sing   ">
+<div class="num">No.091</div><h2>SING, SING, SING</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=CVRfc7y7Rec" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="92 慎吾ママのおはロック   ">
+<div class="num">No.092</div><h2>慎吾ママのおはロック</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="93 人生のメリーゴーランド   ">
+<div class="num">No.093</div><h2>人生のメリーゴーランド</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="94 吹奏楽のための音詩「輝きの海へ」   ">
+<div class="num">No.094</div><h2>吹奏楽のための音詩「輝きの海へ」</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=kIIhUvZ0ZN0" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="95 吹奏楽のための「風之舞」   ">
+<div class="num">No.095</div><h2>吹奏楽のための「風之舞」</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=jcaqnhUf67A" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="96 吹奏楽のための民話   ">
+<div class="num">No.096</div><h2>吹奏楽のための民話</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=30M821LdfJo" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="97 スーパーサウンドトレーニング   ">
+<div class="num">No.097</div><h2>スーパーサウンドトレーニング</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="98 スターパズルマーチ   ">
+<div class="num">No.098</div><h2>スターパズルマーチ</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=BtWh4eFyMV0" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="99 stand by me   ">
+<div class="num">No.099</div><h2>Stand by me</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="応援" data-status="楽譜だな" data-search="100 ストライクアップざバンド   ">
+<div class="num">No.100</div><h2>ストライクアップざバンド</h2>
+<div class="tags"><span class="tag">応援</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="応援" data-status="楽譜だな" data-search="101 スポーツ応援歌集 vol.2   ">
+<div class="num">No.101</div><h2>スポーツ応援歌集 vol.2</h2>
+<div class="tags"><span class="tag">応援</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="アンサンブル" data-status="楽譜だな" data-search="102 three of a kind   ">
+<div class="num">No.102</div><h2>three of a kind</h2>
+<div class="tags"><span class="tag">アンサンブル</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="103 swallowtail butterfly 〜あいのうた〜   ">
+<div class="num">No.103</div><h2>Swallowtail Butterfly 〜あいのうた〜</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="応援" data-status="楽譜だな" data-search="104 駿台甲府高校校歌   ">
+<div class="num">No.104</div><h2>駿台甲府高校校歌</h2>
+<div class="tags"><span class="tag">応援</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="105 青春アミーゴ   ">
+<div class="num">No.105</div><h2>青春アミーゴ</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="106 青春の輝き   ">
+<div class="num">No.106</div><h2>青春の輝き</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=U3YG5j4_nec" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="107 second suite   ">
+<div class="num">No.107</div><h2>Second Suite</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=tzEheHyNUC4" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="108 sesame street theme   ">
+<div class="num">No.108</div><h2>Sesame Street Theme</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=Ju0TtOHrr80" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="109 セドナ   ">
+<div class="num">No.109</div><h2>セドナ</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="110 celebration for winds and percussion   ">
+<div class="num">No.110</div><h2>celebration for winds and percussion</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=fgEv2ocoNcw" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="応援" data-status="楽譜だな" data-search="111 全国高等学校野球大会の歌   ">
+<div class="num">No.111</div><h2>全国高等学校野球大会の歌</h2>
+<div class="tags"><span class="tag">応援</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="応援" data-status="楽譜だな" data-search="112 全国総体式典音楽ブロードウェイワンステップ   ">
+<div class="num">No.112</div><h2>全国総体式典音楽ブロードウェイワンステップ</h2>
+<div class="tags"><span class="tag">応援</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="113 千本桜   ">
+<div class="num">No.113</div><h2>千本桜</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=5BGVBujNjFg" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="応援" data-status="楽譜だな" data-search="114 総体用楽譜   ">
+<div class="num">No.114</div><h2>総体用楽譜</h2>
+<div class="tags"><span class="tag">応援</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="115 ソーランファンク   ">
+<div class="num">No.115</div><h2>ソーランファンク</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=Awusjsi0R8k" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="116 そばかす   ">
+<div class="num">No.116</div><h2>そばかす</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="117 第九brass rock   ">
+<div class="num">No.117</div><h2>第九Brass Rock</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=VZ958SAjh3E" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="118 第9 brack rock   ">
+<div class="num">No.118</div><h2>第9 brack rock</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="119 タイタニックメドレー   ">
+<div class="num">No.119</div><h2>タイタニックメドレー</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=3U83rYKoJ6Q" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="120 宝島   ">
+<div class="num">No.120</div><h2>宝島</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=EeCHF14NyY8" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="121 小さな恋のうた   ">
+<div class="num">No.121</div><h2>小さな恋のうた</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=OvpXkdN2mco" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="122 小さな世界   ">
+<div class="num">No.122</div><h2>小さな世界</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=owxl905GOuk" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="123 twist and shout   ">
+<div class="num">No.123</div><h2>twist and shout</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="124 土蜘蛛伝説〜能「土蜘蛛」の物語による狂詩曲〜   ">
+<div class="num">No.124</div><h2>土蜘蛛伝説〜能「土蜘蛛」の物語による狂詩曲〜</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=-fJ82uQ48kU" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="125 てぃーちてぃーる〜沖縄民謡による〜   ">
+<div class="num">No.125</div><h2>てぃーちてぃーる〜沖縄民謡による〜</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="126 take the a train   ">
+<div class="num">No.126</div><h2>Take the A train</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=WMzXSIiSO6M" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="127 disney at the movies   ">
+<div class="num">No.127</div><h2>DISNEY AT THE MOVIES</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=KZXIYfaR96s" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="128 ディズニーファンティリュージョン   ">
+<div class="num">No.128</div><h2>ディズニーファンティリュージョン</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=qZ93X4k0pyw" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="129 ディズニーメドレー   ">
+<div class="num">No.129</div><h2>ディズニーメドレー</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="130 ディズニーメドレー(岩井直薄)   ">
+<div class="num">No.130</div><h2>ディズニーメドレー(岩井直薄)</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=YMdO2b2SKI4" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="131 鉄腕アトム   ">
+<div class="num">No.131</div><h2>鉄腕アトム</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=1ft0je5ZV9M" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="132 天体観測   ">
+<div class="num">No.132</div><h2>天体観測</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="133 トォロワジェムバレエシメリック   ">
+<div class="num">No.133</div><h2>トォロワジェムバレエシメリック</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="アンサンブル" data-status="楽譜だな" data-search="134 鳥之岩楠船神〜サクソフォーン四重奏と打楽器三重奏のための神話〜   ">
+<div class="num">No.134</div><h2>鳥之岩楠船神〜サクソフォーン四重奏と打楽器三重奏のための神話〜</h2>
+<div class="tags"><span class="tag">アンサンブル</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="135 鳥之石楠船神 〜吹奏楽と打楽器のための神話〜   ">
+<div class="num">No.135</div><h2>鳥之石楠船神 〜吹奏楽と打楽器のための神話〜</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=d8i3dDBhzvY" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="アンサンブル" data-status="楽譜だな" data-search="136 トリプルあいすⅱ   ">
+<div class="num">No.136</div><h2>トリプルあいすⅡ</h2>
+<div class="tags"><span class="tag">アンサンブル</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="137 train train   ">
+<div class="num">No.137</div><h2>Train train</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=eVfA8MjoO3g" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="138 ナウシカコレクション   ">
+<div class="num">No.138</div><h2>ナウシカコレクション</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="139 尚美ウインドスタディ   ">
+<div class="num">No.139</div><h2>尚美ウインドスタディ</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="140 尚美ウインドスタディ   ">
+<div class="num">No.140</div><h2>尚美ウインドスタディ</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="アンサンブル" data-status="楽譜だな" data-search="141 梨の形をした３つの小品〜i，ii   ">
+<div class="num">No.141</div><h2>梨の形をした３つの小品〜I，II</h2>
+<div class="tags"><span class="tag">アンサンブル</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="アンサンブル" data-status="楽譜だな" data-search="142 梨の形をした3つの小品〜iii   ">
+<div class="num">No.142</div><h2>梨の形をした3つの小品〜III</h2>
+<div class="tags"><span class="tag">アンサンブル</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="143 夏色   ">
+<div class="num">No.143</div><h2>夏色</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=YzZecnIQP-0" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="144 夏色   ">
+<div class="num">No.144</div><h2>夏色</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=YzZecnIQP-0" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="145 夏祭り   ">
+<div class="num">No.145</div><h2>夏祭り</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=5ry2b_6m9Zw" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="146 波乗りジョニー   ">
+<div class="num">No.146</div><h2>波乗りジョニー</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="147 ニンジャリバンバン   ">
+<div class="num">No.147</div><h2>ニンジャリバンバン</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="148 のだめカンタービレ   ">
+<div class="num">No.148</div><h2>のだめカンタービレ</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="149 novena   ">
+<div class="num">No.149</div><h2>NOVENA</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="150 highlights from harry potter   ">
+<div class="num">No.150</div><h2>HIGHLIGHTS FROM HARRY POTTER</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="151 パイレーツオブカリビアン   ">
+<div class="num">No.151</div><h2>パイレーツオブカリビアン</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=-zLTurUfx0s" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="アンサンブル" data-status="楽譜だな" data-search="152 薄暮の都市ー8人の奏者のためにー   ">
+<div class="num">No.152</div><h2>薄暮の都市ー8人の奏者のためにー</h2>
+<div class="tags"><span class="tag">アンサンブル</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="153 buglers holiday   ">
+<div class="num">No.153</div><h2>Buglers holiday</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=rzsPchFxTq4" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="154 vacation   ">
+<div class="num">No.154</div><h2>VACATION</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/shorts/10pMHlLnSuw" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="155 バッカスの行列   ">
+<div class="num">No.155</div><h2>バッカスの行列</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=xMOF0lAzZuI" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="156 back to the future   ">
+<div class="num">No.156</div><h2>BACK TO THE FUTURE</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=-MFL_BU1Wv8" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="157 花-memento -mori -   ">
+<div class="num">No.157</div><h2>花-Memento -Mori -</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="158 happiness   ">
+<div class="num">No.158</div><h2>Happiness</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=rggGFeSyiLA" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="159 paradise has no border   ">
+<div class="num">No.159</div><h2>Paradise Has No Border</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=DzVH-eMd17s" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="160 harrison&#x27;s dream   ">
+<div class="num">No.160</div><h2>HARRISON&#x27;S DREAM</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=5E2a-0C_ItE" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="161 ハリソンの夢   ">
+<div class="num">No.161</div><h2>ハリソンの夢</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=5E2a-0C_ItE" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="アンサンブル" data-status="楽譜だな" data-search="162 ハリソンの夢 金管パーカス その他   ">
+<div class="num">No.162</div><h2>ハリソンの夢 金管パーカス その他</h2>
+<div class="tags"><span class="tag">アンサンブル</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="163 遥か   ">
+<div class="num">No.163</div><h2>遥か</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="164 春〜spring〜   ">
+<div class="num">No.164</div><h2>春〜spring〜</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="165 pieces of a dream   ">
+<div class="num">No.165</div><h2>PIECES OF A DREAM</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="166 秘儀iii   ">
+<div class="num">No.166</div><h2>秘儀III</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=uGMtPslwk2E" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="167 秘儀ⅱ〜七声部の管楽オーケストラと4人の打楽器奏者のための〜   ">
+<div class="num">No.167</div><h2>秘儀Ⅱ〜七声部の管楽オーケストラと4人の打楽器奏者のための〜</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=TT-P4c9qw_c" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="168 秘儀v   ">
+<div class="num">No.168</div><h2>秘儀V</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="169 秘儀ⅳ〈行進〉   ">
+<div class="num">No.169</div><h2>秘儀Ⅳ〈行進〉</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=cgD-Fvqimy4" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="170 美女と野獣   ">
+<div class="num">No.170</div><h2>美女と野獣</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=x2IIbbH5GUA" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="応援" data-status="楽譜だな" data-search="171 美中の美   ">
+<div class="num">No.171</div><h2>美中の美</h2>
+<div class="tags"><span class="tag">応援</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=7cR2BHlBZ14" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="172 必殺！-必殺仕事人〜荒野の果てに-   ">
+<div class="num">No.172</div><h2>必殺！-必殺仕事人〜荒野の果てに-</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=Zg4-NHhTJa8" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="応援" data-status="楽譜だな" data-search="173 ヒットチャンス   ">
+<div class="num">No.173</div><h2>ヒットチャンス</h2>
+<div class="tags"><span class="tag">応援</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="174 ピンク・レディー・メドレー   ">
+<div class="num">No.174</div><h2>ピンク・レディー・メドレー</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=NJQF9vJGQjo" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="175 fire work   ">
+<div class="num">No.175</div><h2>Fire work</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="応援" data-status="楽譜だな" data-search="176 平成8年度全国高等学校総合体育大会式典音楽使用曲(ふぁんふぁーれ)   ">
+<div class="num">No.176</div><h2>平成8年度全国高等学校総合体育大会式典音楽使用曲(ふぁんふぁーれ)</h2>
+<div class="tags"><span class="tag">応援</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="応援" data-status="楽譜だな" data-search="177 ファンファーレコレクション2008   ">
+<div class="num">No.177</div><h2>ファンファーレコレクション2008</h2>
+<div class="tags"><span class="tag">応援</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="178 フィガロの結婚（序曲）   ">
+<div class="num">No.178</div><h2>フィガロの結婚（序曲）</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="179 風紋   ">
+<div class="num">No.179</div><h2>風紋</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=_hc1bXtYwTw" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="180 ふじの山   ">
+<div class="num">No.180</div><h2>ふじの山</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="181 puszta   ">
+<div class="num">No.181</div><h2>PUSZTA</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=kh7-ATjqyQc" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="182 フックト・オン・ビートルズ   ">
+<div class="num">No.182</div><h2>フックト・オン・ビートルズ</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="183 fragile   ">
+<div class="num">No.183</div><h2>fragile</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="184 frower of yourh   ">
+<div class="num">No.184</div><h2>Frower of yourh</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="アンサンブル" data-status="楽譜だな" data-search="185 フルートアンサンブルワールドvol.1   ">
+<div class="num">No.185</div><h2>フルートアンサンブルワールドvol.1</h2>
+<div class="tags"><span class="tag">アンサンブル</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="186 フレンズ   ">
+<div class="num">No.186</div><h2>フレンズ</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="187 blowin   ">
+<div class="num">No.187</div><h2>BLOWIN</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="188 belwin   ">
+<div class="num">No.188</div><h2>Belwin</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="189 ホール・ニュー・ワールド   ">
+<div class="num">No.189</div><h2>ホール・ニュー・ワールド</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=Y69KgUrJGD4" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="190 ポニーテールとシュシュ   ">
+<div class="num">No.190</div><h2>ポニーテールとシュシュ</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="191 ボーン・トゥ・ラブ・ユー   ">
+<div class="num">No.191</div><h2>ボーン・トゥ・ラブ・ユー</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="192 ボクの背中には羽根がある   ">
+<div class="num">No.192</div><h2>ボクの背中には羽根がある</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="193 僕らのインベンション   ">
+<div class="num">No.193</div><h2>僕らのインベンション</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=YxKLYTLsQkM" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="194 pop art〜ロイ・リキテンスタインのための音楽〜   ">
+<div class="num">No.194</div><h2>Pop Art〜ロイ・リキテンスタインのための音楽〜</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=O4SmA-XPvvc" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="応援" data-status="楽譜だな" data-search="195 炎のファイター   ">
+<div class="num">No.195</div><h2>炎のファイター</h2>
+<div class="tags"><span class="tag">応援</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=ca6AQKd4eCE" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="196 負けないで   ">
+<div class="num">No.196</div><h2>負けないで</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=V3wiWa7uc1E" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="アンサンブル" data-status="楽譜だな" data-search="197 ミスティックブラス   ">
+<div class="num">No.197</div><h2>ミスティックブラス</h2>
+<div class="tags"><span class="tag">アンサンブル</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="198 宮崎駿アニメファンタジー   ">
+<div class="num">No.198</div><h2>宮崎駿アニメファンタジー</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=uzWgu0PChe8" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="アンサンブル" data-status="楽譜だな" data-search="199 雅3人のマリンバ奏者のための   ">
+<div class="num">No.199</div><h2>雅3人のマリンバ奏者のための</h2>
+<div class="tags"><span class="tag">アンサンブル</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=hrrGcqGJPXA" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="200 ミュージック・アワー   ">
+<div class="num">No.200</div><h2>ミュージック・アワー</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="201 未来へ   ">
+<div class="num">No.201</div><h2>未来へ</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=2zDuVELpsW0" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="202 magenポルノグラフィティー   ">
+<div class="num">No.202</div><h2>Magenポルノグラフィティー</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="203 metropolis1927   ">
+<div class="num">No.203</div><h2>Metropolis1927</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=2iJDYUA8KJc" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="204 女々しくて   ">
+<div class="num">No.204</div><h2>女々しくて</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=GOYL0FXEV6g" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="応援" data-status="楽譜だな" data-search="205 燃える闘魂   ">
+<div class="num">No.205</div><h2>燃える闘魂</h2>
+<div class="tags"><span class="tag">応援</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="アンサンブル" data-status="楽譜だな" data-search="206 木管五重奏 日本の歌   ">
+<div class="num">No.206</div><h2>木管五重奏 日本の歌</h2>
+<div class="tags"><span class="tag">アンサンブル</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="207 モンキーターン   ">
+<div class="num">No.207</div><h2>モンキーターン</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=DvfgKS2Wnvo" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="208 やさしくなりたい   ">
+<div class="num">No.208</div><h2>やさしくなりたい</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="209 やってみようピクニック   ">
+<div class="num">No.209</div><h2>やってみようピクニック</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="210 ユーロビートディズニーメドレー   ">
+<div class="num">No.210</div><h2>ユーロビートディズニーメドレー</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=38JbXTL-P1U" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="211 夢の冒険   ">
+<div class="num">No.211</div><h2>夢の冒険</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="212 ようかい体操第一   ">
+<div class="num">No.212</div><h2>ようかい体操第一</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="応援" data-status="楽譜だな" data-search="213 雷神 thunderer march   ">
+<div class="num">No.213</div><h2>雷神 thunderer march</h2>
+<div class="tags"><span class="tag">応援</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=kM1mw45nmYs" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="214 la speranza   ">
+<div class="num">No.214</div><h2>La speranza</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=CUzvodFDE18" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="215 ラッキープール   ">
+<div class="num">No.215</div><h2>ラッキープール</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="216 runner   ">
+<div class="num">No.216</div><h2>RUNNER</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=4PHAWj_DPMw" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="217 ritual of saakes   ">
+<div class="num">No.217</div><h2>Ritual of Saakes</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="218 ルパン三世のテーマ   ">
+<div class="num">No.218</div><h2>ルパン三世のテーマ</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=NpxjuXkV6gs" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="219 レイダース コーチ   ">
+<div class="num">No.219</div><h2>レイダース コーチ</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="220 let&#x27;s swing!!   ">
+<div class="num">No.220</div><h2>Let&#x27;s Swing!!</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=8Q6lfez7CN4" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="221 レットイットゴーありのままで   ">
+<div class="num">No.221</div><h2>レットイットゴーありのままで</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=cojOQsnND0g" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="応援" data-status="楽譜だな" data-search="222 ワシントンポスト   ">
+<div class="num">No.222</div><h2>ワシントンポスト</h2>
+<div class="tags"><span class="tag">応援</span><span class="tag st">楽譜だな</span></div>
+<a class="ref" href="https://www.youtube.com/watch?v=NeQJjPz4S18" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="ポップス" data-status="楽譜だな" data-search="223 忘れない日々   ">
+<div class="num">No.223</div><h2>忘れない日々</h2>
+<div class="tags"><span class="tag">ポップス</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="224 once more unto the breach!   ">
+<div class="num">No.224</div><h2>ONCE MORE UNTO THE BREACH!</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="コンクール" data-status="楽譜だな" data-search="225 once more unto the breach!(大)   ">
+<div class="num">No.225</div><h2>ONCE MORE UNTO THE BREACH!(大)</h2>
+<div class="tags"><span class="tag">コンクール</span><span class="tag st">楽譜だな</span></div>
+</article>
+<article class="card" data-genre="アンサンブル" data-status="楽譜だな" data-search="226 わだつみの暗翳 林大地 マエストロ出版 木管八重奏">
+<div class="num">No.226</div><h2>わだつみの暗翳</h2>
+<div class="tags"><span class="tag">アンサンブル</span><span class="tag st">楽譜だな</span></div>
+<div class="meta">林大地 / マエストロ出版 / 木管八重奏 / スコア・フルート・B♭クラリネット・バスクラリネット・アルトサックス・テナーサックス・バリトンサックス</div><a class="ref" href="https://youtu.be/-RJmEnkZpWs?si=BytdUawGw3ibK2pJ" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="アンサンブル" data-status="楽譜だな" data-search="227 紅蓮の斜陽〜8人の打楽器奏者のために〜 ジェリーグラステイル ブレーンミュージック 打楽器八重奏">
+<div class="num">No.227</div><h2>紅蓮の斜陽〜8人の打楽器奏者のために〜</h2>
+<div class="tags"><span class="tag">アンサンブル</span><span class="tag st">楽譜だな</span></div>
+<div class="meta">ジェリーグラステイル / ブレーンミュージック / 打楽器八重奏</div><a class="ref" href="https://youtu.be/ZARyDZKqv-U?si=MKJxHoAvOwI7jz8b" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+<article class="card" data-genre="アンサンブル" data-status="楽譜だな" data-search="228 phantom dance 福田洋介 windsscore サクソフォーン六重奏">
+<div class="num">No.228</div><h2>Phantom Dance</h2>
+<div class="tags"><span class="tag">アンサンブル</span><span class="tag st">楽譜だな</span></div>
+<div class="meta">福田洋介 / WindsScore / サクソフォーン六重奏 / ソプラノサックス・アルトサックス・テナーサックス・バリトンサックス</div><a class="ref" href="https://youtu.be/Ve0CA8V_k8A?si=7JnusB4hxHx5hHE4" target="_blank" rel="noopener">▶ 参考音源を開く</a></article>
+
+</div><script>
+var g='すべて',s='すべて';
+function apply(){var q=document.getElementById('q').value.toLowerCase(),n=0;
+document.querySelectorAll('.card').forEach(function(c){
+var ok=(g==='すべて'||c.dataset.genre===g)&&(s==='すべて'||c.dataset.status===s)&&(!q||c.dataset.search.indexOf(q)>=0);
+c.style.display=ok?'':'none';if(ok)n++;});
+document.getElementById('count').textContent=n+'曲';}
+document.getElementById('q').addEventListener('input',apply);
+document.querySelectorAll('#genres .chip').forEach(function(b){b.onclick=function(){g=b.dataset.g;document.querySelectorAll('#genres .chip').forEach(function(x){x.classList.toggle('on',x===b)});apply();}});
+document.querySelectorAll('#statuses .chip').forEach(function(b){b.onclick=function(){s=b.dataset.s;document.querySelectorAll('#statuses .chip').forEach(function(x){x.classList.toggle('on',x===b)});apply();}});
+apply();
+</script></body></html>
